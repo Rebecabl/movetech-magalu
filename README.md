@@ -24,6 +24,4 @@ Projeto desenvolvido em Bash Shell Script com os seguintes recursos:
 * Git
 * GitHub
 
-### Autor
 
-Rebeca Barbosa Lourenço
